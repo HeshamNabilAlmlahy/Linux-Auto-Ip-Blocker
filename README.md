@@ -1,4 +1,4 @@
-# Linux Gateway Automated IP Blocker (`iptables` + `ipset` + `AbuseIPDB`)
+# Linux Automated IP Blocker (`iptables` + `ipset` + `AbuseIPDB`)
 
 A lightweight, high-performance automated defense pipeline for Linux gateways. It captures inbound connection attempts at the earliest packet-processing stage, enriches and evaluates source IP reputation via **AbuseIPDB** using round-robin API key rotation, and drops confirmed malicious traffic in the kernel using **`ipset`** and **`iptables` (`raw` table)**.
 
