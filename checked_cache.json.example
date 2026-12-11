@@ -1,20 +1,6 @@
 {
   "entries": {
-    "104.28.198.157": {
-      "is_mal": false,
-      "reports": 0,
-      "score": 0,
-      "meta": {
-        "country": "Yemen",
-        "domain": "cloudflare.com",
-        "usage_type": "Data Center/Web Hosting/Transit",
-        "isp": "Cloudflare, Inc.",
-        "top_categories": "N/A",
-        "top_reporters": "N/A"
-      },
-      "checked_at": "2026-12-11"
-    },
-   
+       
     "2.57.122.209": {
       "is_mal": true,
       "reports": 37597,
