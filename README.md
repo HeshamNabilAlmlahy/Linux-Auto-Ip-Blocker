@@ -1,6 +1,6 @@
-# Linux Automated IP Blocker (`iptables` + `ipset` + `AbuseIPDB`)
+# Linux-Auto-Ip-Blocker (`iptables` + `ipset` + `AbuseIPDB`)
 
-A lightweight, high-performance automated defense pipeline for Linux gateways. It captures inbound connection attempts at the earliest packet-processing stage, enriches and evaluates source IP reputation via **AbuseIPDB** using round-robin API key rotation, and drops confirmed malicious traffic in the kernel using **`ipset`** and **`iptables` (`raw` table)**.
+A lightweight, high-performance automated defense pipeline for Linux servers. It captures inbound connection attempts at the earliest packet-processing stage, enriches and evaluates source IP reputation via **AbuseIPDB** using round-robin API key rotation, and drops confirmed malicious traffic in the kernel using **`ipset`** and **`iptables` (`raw` table)**.
 
 ---
 
@@ -20,7 +20,7 @@ A lightweight, high-performance automated defense pipeline for Linux gateways. I
 ## Repository Structure
 
 ```text
-auto-ip-blocker/
+Linux-Auto-Ip-Blocker/
 ├── README.md
 ├── .gitignore
 ├── auto_pipeline.sh
@@ -65,7 +65,7 @@ python3 -m py_compile /etc/ip-categories/check_and_block.py
 Ensure inbound connections are logged with `IN_CONN_IP:` in the `raw` table. The `DROP` rule referencing `mal_ips` is automatically inserted at position `1` by `check_and_block.py`:
 
 ```bash
-# Example: Log new inbound TCP SYN packets on the WAN interface (replace eth0 as needed)
+# Example: Log new inbound TCP SYN packets on the public network interface (replace eth0 as needed)
 sudo iptables -t raw -A PREROUTING -i eth0 -p tcp --syn -j LOG --log-prefix "IN_CONN_IP: " --log-level 4
 ```
 
