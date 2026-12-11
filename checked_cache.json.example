@@ -1,0 +1,132 @@
+{
+  "entries": {
+    "104.28.198.157": {
+      "is_mal": false,
+      "reports": 0,
+      "score": 0,
+      "meta": {
+        "country": "Yemen",
+        "domain": "cloudflare.com",
+        "usage_type": "Data Center/Web Hosting/Transit",
+        "isp": "Cloudflare, Inc.",
+        "top_categories": "N/A",
+        "top_reporters": "N/A"
+      },
+      "checked_at": "2026-12-11"
+    },
+   
+    "2.57.122.209": {
+      "is_mal": true,
+      "reports": 37597,
+      "score": 100,
+      "meta": {
+        "country": "Romania",
+        "domain": "dmzhost.co",
+        "usage_type": "Data Center/Web Hosting/Transit",
+        "isp": "TECHOFF SRV LIMITED",
+        "top_categories": "Brute-Force:99, SSH:98, Hacking:5",
+        "top_reporters": "Germany:58, Japan:8, France:8"
+      },
+      "checked_at": "2026-12-11"
+    },
+    "5.187.38.30": {
+      "is_mal": true,
+      "reports": 10193,
+      "score": 100,
+      "meta": {
+        "country": "Hong Kong",
+        "domain": "koddos.net",
+        "usage_type": "Data Center/Web Hosting/Transit",
+        "isp": "Amarutu Technology Ltd",
+        "top_categories": "Port Scan:92, Hacking:10, Brute-Force:5",
+        "top_reporters": "United States of America:37, Germany:19, Finland:9"
+      },
+      "checked_at": "2026-12-11"
+    },
+    "5.188.206.34": {
+      "is_mal": true,
+      "reports": 11032,
+      "score": 100,
+      "meta": {
+        "country": "Bulgaria",
+        "domain": "fasthost.ltd",
+        "usage_type": "Data Center/Web Hosting/Transit",
+        "isp": "VPS and Shared Hosting",
+        "top_categories": "Port Scan:98, Hacking:6, Brute-Force:1",
+        "top_reporters": "United States of America:40, Germany:26, Netherlands:13"
+      },
+      "checked_at": "2026-12-11"
+    },
+    "5.226.140.43": {
+      "is_mal": true,
+      "reports": 1994,
+      "score": 0,
+      "meta": {
+        "country": "United Kingdom of Great Britain and Northern Ireland",
+        "domain": "infrawat.ch",
+        "usage_type": "Data Center/Web Hosting/Transit",
+        "isp": "Infrawatch Limited",
+        "top_categories": "Port Scan:93, Hacking:9, Brute-Force:4",
+        "top_reporters": "United States of America:69, Germany:10, Netherlands:4"
+      },
+      "checked_at": "2026-12-11"
+    },
+    "5.226.140.82": {
+      "is_mal": true,
+      "reports": 2404,
+      "score": 0,
+      "meta": {
+        "country": "United Kingdom of Great Britain and Northern Ireland",
+        "domain": "infrawat.ch",
+        "usage_type": "Data Center/Web Hosting/Transit",
+        "isp": "Infrawatch Limited",
+        "top_categories": "Port Scan:96, Hacking:7, Brute-Force:5",
+        "top_reporters": "United States of America:72, Germany:7, Russian Federation:3"
+      },
+      "checked_at": "2026-12-11"
+    },
+    "5.255.127.230": {
+      "is_mal": true,
+      "reports": 2573,
+      "score": 100,
+      "meta": {
+        "country": "Netherlands",
+        "domain": "theinfrastructure.group",
+        "usage_type": "Data Center/Web Hosting/Transit",
+        "isp": "The Infrastructure Group B.V.",
+        "top_categories": "Port Scan:98, Hacking:3, Brute-Force:2",
+        "top_reporters": "United States of America:49, Germany:17, Netherlands:10"
+      },
+      "checked_at": "2026-12-11"
+    },
+    "8.216.8.28": {
+      "is_mal": true,
+      "reports": 580,
+      "score": 100,
+      "meta": {
+        "country": "Japan",
+        "domain": "alibabacloud.com",
+        "usage_type": "Data Center/Web Hosting/Transit",
+        "isp": "Alibaba Cloud (Singapore) Private Limited",
+        "top_categories": "Port Scan:94, Hacking:21, Email Spam:3",
+        "top_reporters": "United States of America:51, France:13, Germany:11"
+      },
+      "checked_at": "2026-12-11"
+    },
+    "13.89.123.186": {
+      "is_mal": true,
+      "reports": 1273,
+      "score": 100,
+      "meta": {
+        "country": "United States of America",
+        "domain": "microsoft.com",
+        "usage_type": "University/College/School",
+        "isp": "Microsoft Corporation",
+        "top_categories": "Port Scan:86, Hacking:14, Brute-Force:9",
+        "top_reporters": "United States of America:53, Germany:11, France:6"
+      },
+      "checked_at": "2026-12-11"
+    }
+    
+  }
+}
