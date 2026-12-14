@@ -25,8 +25,7 @@ Linux-Auto-Ip-Blocker/
 ├── .gitignore
 ├── auto_pipeline.sh
 ├── check_and_block.py
-├── abuse_api_keys.txt.example
-└── allowlist.txt.example
+└── abuse_api_keys.txt.example
 ```
 
 ---
