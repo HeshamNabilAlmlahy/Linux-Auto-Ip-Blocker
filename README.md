@@ -49,7 +49,7 @@ ipset --version
 sudo mkdir -p /etc/ip-categories
 sudo cp auto_pipeline.sh check_and_block.py /etc/ip-categories/
 sudo cp abuse_api_keys.txt.example /etc/ip-categories/abuse_api_keys.txt
-sudo cp allowlist.txt.example /etc/ip-categories/allowlist.txt
+sudo touch /etc/ip-categories/allowlist.txt
 ```
 
 ### 2. Configure AbuseIPDB API Keys & Permissions
